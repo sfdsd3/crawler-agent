@@ -1,0 +1,6 @@
+httpx>=0.27
+beautifulsoup4>=4.12
+lxml>=5.0
+trafilatura>=1.12
+# 可选：JS 渲染页/反爬兜底时启用
+# scrapling>=0.2
